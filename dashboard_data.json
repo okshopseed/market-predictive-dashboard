@@ -1,103 +1,103 @@
 {
-    "last_updated": "2026-11-25T15:57:12.790045+07:00",
-    "prediction_for_date": "2026-11-25",
+    "last_updated": "2026-11-26T15:42:54.265091+07:00",
+    "prediction_for_date": "2026-11-26",
     "tomorrow_predictions": {
-        "S&P 500": 0.0016613599512562,
-        "Nasdaq": 0.0025087219544611375,
-        "Gold": 0.007262329936361894,
-        "SCB": 0.011514152021886263,
-        "TQM": -0.008838690515296154,
-        "IVV": -0.0012738411469985311,
-        "Google": 0.005462909217379494,
-        "NVDA": -0.0007231128574791448,
-        "AMD": -0.009079362881502044,
-        "TSM": 0.0002819477548789233,
-        "SMH": -0.0100574037040027,
-        "MU": -0.0001842316051607645,
-        "WDC": -0.004398593528508979,
-        "TSLA": -0.0025677629257912626,
-        "RKLB": 0.01530933028161692,
-        "Bitcoin": 0.0019341807334711763
+        "S&P 500": -0.004469648336341172,
+        "Nasdaq": 0.0018166811847341333,
+        "Gold": 0.007122818298727663,
+        "SCB": 0.011582181595840525,
+        "TQM": -0.009217164895536666,
+        "IVV": -0.0029800645838629763,
+        "Google": 0.0020243990660048132,
+        "NVDA": 0.0005238519316362756,
+        "AMD": 0.001787209571796001,
+        "TSM": 0.00288895198765734,
+        "SMH": -0.009395089102656046,
+        "MU": 0.0002090482780593483,
+        "WDC": -0.011909141948553786,
+        "TSLA": 0.014663707288008058,
+        "RKLB": -0.0040201125334095285,
+        "Bitcoin": 0.0012786478400272818
     },
     "tomorrow_details": {
         "S&P 500": {
-            "predicted_pct": 0.0016613599512562,
-            "predicted_dir": "Up",
-            "rf_pct": 0.009135878866679097,
-            "arima_pct": 0.001563302348712751,
-            "news_pct": -0.00016920094007050548,
-            "price_ml_pct": -0.0015463900210526326,
+            "predicted_pct": -0.004469648336341172,
+            "predicted_dir": "Down",
+            "rf_pct": 0.0054752859253630794,
+            "arima_pct": -0.0011268008658826248,
+            "news_pct": -0.006104983479105929,
+            "price_ml_pct": -0.004698440336842107,
             "price_ml_dir": "Down",
-            "probability_up": 0.4613402494736842,
+            "probability_up": 0.38253899157894733,
             "price_ml_models": {
-                "logistic": 0.3639,
-                "random_forest": 0.3556,
-                "gradient_boosting": 0.6664,
-                "stacking": 0.4845
+                "logistic": 0.5707,
+                "random_forest": 0.2528,
+                "gradient_boosting": 0.1942,
+                "stacking": 0.54
             },
             "news_info": {
                 "direction": "Down",
-                "article_count": 9,
-                "avg_credibility": 94.6,
-                "sentiment_raw": -0.0085
+                "article_count": 11,
+                "avg_credibility": 93.5,
+                "sentiment_raw": -0.3052
             },
             "weights": {
-                "rf": 0.191,
-                "arima": 0.063,
-                "news": 0.705,
-                "price_ml": 0.041
+                "rf": 0.117,
+                "arima": 0.044,
+                "news": 0.795,
+                "price_ml": 0.044
             },
             "model_source": "adaptive_ensemble"
         },
         "Nasdaq": {
-            "predicted_pct": 0.0025087219544611375,
+            "predicted_pct": 0.0018166811847341333,
             "predicted_dir": "Up",
-            "rf_pct": 0.017835177946354863,
-            "arima_pct": 0.0022382319363548316,
-            "news_pct": 0.001961312977099237,
-            "price_ml_pct": -0.007261696836518046,
+            "rf_pct": 0.0021062197747331703,
+            "arima_pct": -0.000308816726411919,
+            "news_pct": 0.001959386666666666,
+            "price_ml_pct": -0.0019163994692144339,
             "price_ml_dir": "Down",
-            "probability_up": 0.31845757908704886,
+            "probability_up": 0.45209001326963916,
             "price_ml_models": {
-                "logistic": 0.3807,
-                "random_forest": 0.3771,
-                "gradient_boosting": 0.0513,
-                "stacking": 0.5177
-            },
-            "news_info": {
-                "direction": "Up",
-                "article_count": 7,
-                "avg_credibility": 93.6,
-                "sentiment_raw": 0.0981
-            },
-            "weights": {
-                "rf": 0.048,
-                "arima": 0.02,
-                "news": 0.909,
-                "price_ml": 0.023
-            },
-            "model_source": "adaptive_ensemble"
-        },
-        "Gold": {
-            "predicted_pct": 0.007262329936361894,
-            "predicted_dir": "Up",
-            "rf_pct": -0.00028671398469724775,
-            "arima_pct": 0.0021778049897719647,
-            "news_pct": 0.003664854111405836,
-            "price_ml_pct": 0.00761663134432784,
-            "price_ml_dir": "Up",
-            "probability_up": 0.690415783608196,
-            "price_ml_models": {
-                "logistic": 0.5473,
-                "random_forest": 0.7079,
-                "gradient_boosting": 0.9079,
-                "stacking": 0.555
+                "logistic": 0.6665,
+                "random_forest": 0.3818,
+                "gradient_boosting": 0.2679,
+                "stacking": 0.5277
             },
             "news_info": {
                 "direction": "Up",
                 "article_count": 4,
-                "avg_credibility": 94.2,
-                "sentiment_raw": 0.1832
+                "avg_credibility": 93.8,
+                "sentiment_raw": 0.098
+            },
+            "weights": {
+                "rf": 0.048,
+                "arima": 0.02,
+                "news": 0.905,
+                "price_ml": 0.027
+            },
+            "model_source": "adaptive_ensemble"
+        },
+        "Gold": {
+            "predicted_pct": 0.007122818298727663,
+            "predicted_dir": "Up",
+            "rf_pct": 0.00019936867691041748,
+            "arima_pct": -0.0030316591443632413,
+            "news_pct": -0.0006753333333333328,
+            "price_ml_pct": 0.007669848415792106,
+            "price_ml_dir": "Up",
+            "probability_up": 0.6917462103948027,
+            "price_ml_models": {
+                "logistic": 0.4884,
+                "random_forest": 0.6954,
+                "gradient_boosting": 0.9514,
+                "stacking": 0.5813
+            },
+            "news_info": {
+                "direction": "Down",
+                "article_count": 3,
+                "avg_credibility": 95.0,
+                "sentiment_raw": -0.0338
             },
             "weights": {
                 "rf": 0.02,
@@ -108,19 +108,19 @@
             "model_source": "adaptive_ensemble"
         },
         "SCB": {
-            "predicted_pct": 0.011514152021886263,
+            "predicted_pct": 0.011582181595840525,
             "predicted_dir": "Up",
-            "rf_pct": -0.007801934890148859,
-            "arima_pct": -0.00036634861906187073,
+            "rf_pct": -0.0029958255939282886,
+            "arima_pct": 0.0005212869718582468,
             "news_pct": 0.012414000000000001,
-            "price_ml_pct": 0.0004178846035242323,
-            "price_ml_dir": "Up",
-            "probability_up": 0.5104471150881058,
+            "price_ml_pct": -0.0018743815859030822,
+            "price_ml_dir": "Down",
+            "probability_up": 0.45314046035242295,
             "price_ml_models": {
-                "logistic": 0.5287,
-                "random_forest": 0.6139,
-                "gradient_boosting": 0.4744,
-                "stacking": 0.4352
+                "logistic": 0.5392,
+                "random_forest": 0.5926,
+                "gradient_boosting": 0.2465,
+                "stacking": 0.4205
             },
             "news_info": {
                 "direction": "Up",
@@ -137,19 +137,19 @@
             "model_source": "adaptive_ensemble"
         },
         "TQM": {
-            "predicted_pct": -0.008838690515296154,
+            "predicted_pct": -0.009217164895536666,
             "predicted_dir": "Down",
-            "rf_pct": 0.0031776710930644294,
-            "arima_pct": -0.0007470745489557428,
+            "rf_pct": -0.0019373574301395113,
+            "arima_pct": 0.0017174066398201004,
             "news_pct": 0.0,
-            "price_ml_pct": -0.009648183354313215,
+            "price_ml_pct": -0.00972333082562014,
             "price_ml_dir": "Down",
-            "probability_up": 0.2587954161421696,
+            "probability_up": 0.2569167293594965,
             "price_ml_models": {
-                "logistic": 0.3398,
-                "random_forest": 0.1711,
-                "gradient_boosting": 0.0278,
-                "stacking": 0.4601
+                "logistic": 0.3287,
+                "random_forest": 0.1574,
+                "gradient_boosting": 0.0276,
+                "stacking": 0.4767
             },
             "news_info": {
                 "direction": "Neutral",
@@ -158,91 +158,91 @@
                 "sentiment_raw": null
             },
             "weights": {
-                "rf": 0.049,
-                "arima": 0.02,
+                "rf": 0.035,
+                "arima": 0.021,
                 "news": 0.0,
-                "price_ml": 0.931
+                "price_ml": 0.945
             },
             "model_source": "adaptive_ensemble"
         },
         "IVV": {
-            "predicted_pct": -0.0012738411469985311,
+            "predicted_pct": -0.0029800645838629763,
             "predicted_dir": "Down",
-            "rf_pct": -0.003119809133901801,
-            "arima_pct": 0.0014241678275235387,
-            "news_pct": -0.0015286197604790419,
-            "price_ml_pct": 0.0005957238406983079,
-            "price_ml_dir": "Up",
-            "probability_up": 0.5148930960174577,
+            "rf_pct": -0.005364040481385632,
+            "arima_pct": -0.001049343032471304,
+            "news_pct": -0.002866391489361703,
+            "price_ml_pct": -0.008411243557010365,
+            "price_ml_dir": "Down",
+            "probability_up": 0.28971891107474085,
             "price_ml_models": {
-                "logistic": 0.4432,
-                "random_forest": 0.3602,
-                "gradient_boosting": 0.7907,
-                "stacking": 0.4523
+                "logistic": 0.3334,
+                "random_forest": 0.2592,
+                "gradient_boosting": 0.0392,
+                "stacking": 0.578
             },
             "news_info": {
                 "direction": "Down",
-                "article_count": 7,
-                "avg_credibility": 95.4,
-                "sentiment_raw": -0.0764
+                "article_count": 5,
+                "avg_credibility": 94.0,
+                "sentiment_raw": -0.1433
             },
             "weights": {
                 "rf": 0.02,
-                "arima": 0.073,
-                "news": 0.873,
-                "price_ml": 0.033
+                "arima": 0.048,
+                "news": 0.905,
+                "price_ml": 0.027
             },
             "model_source": "adaptive_ensemble"
         },
         "Google": {
-            "predicted_pct": 0.005462909217379494,
+            "predicted_pct": 0.0020243990660048132,
             "predicted_dir": "Up",
-            "rf_pct": 0.012494288161941482,
-            "arima_pct": -0.00339817772086635,
-            "news_pct": 0.005828,
-            "price_ml_pct": -0.004780489679715301,
+            "rf_pct": 0.017125964201453354,
+            "arima_pct": -0.002310102961999074,
+            "news_pct": 0.0,
+            "price_ml_pct": -0.0038149996339603433,
             "price_ml_dir": "Down",
-            "probability_up": 0.3804877580071175,
+            "probability_up": 0.4046250091509914,
             "price_ml_models": {
-                "logistic": 0.3431,
-                "random_forest": 0.3903,
-                "gradient_boosting": 0.289,
-                "stacking": 0.4932
+                "logistic": 0.4658,
+                "random_forest": 0.3859,
+                "gradient_boosting": 0.25,
+                "stacking": 0.5068
             },
             "news_info": {
-                "direction": "Up",
-                "article_count": 2,
-                "avg_credibility": 94.5,
-                "sentiment_raw": 0.2914
+                "direction": "Neutral",
+                "article_count": 0,
+                "avg_credibility": null,
+                "sentiment_raw": null
             },
             "weights": {
-                "rf": 0.02,
-                "arima": 0.027,
-                "news": 0.929,
-                "price_ml": 0.024
+                "rf": 0.249,
+                "arima": 0.419,
+                "news": 0.0,
+                "price_ml": 0.332
             },
             "model_source": "adaptive_ensemble"
         },
         "NVDA": {
-            "predicted_pct": -0.0007231128574791448,
-            "predicted_dir": "Down",
-            "rf_pct": -0.010278896043903944,
-            "arima_pct": 0.03809738590684549,
-            "news_pct": -0.0009309428334714168,
-            "price_ml_pct": -0.004104769618320609,
+            "predicted_pct": 0.0005238519316362756,
+            "predicted_dir": "Up",
+            "rf_pct": -0.030538620827034083,
+            "arima_pct": -0.0019232741094850538,
+            "news_pct": 0.002910910220214568,
+            "price_ml_pct": -0.010301356074154853,
             "price_ml_dir": "Down",
-            "probability_up": 0.39738075954198476,
+            "probability_up": 0.24246609814612868,
             "price_ml_models": {
-                "logistic": 0.8088,
-                "random_forest": 0.2901,
-                "gradient_boosting": 0.0633,
-                "stacking": 0.475
+                "logistic": 0.2288,
+                "random_forest": 0.1993,
+                "gradient_boosting": 0.0435,
+                "stacking": 0.4983
             },
             "news_info": {
-                "direction": "Down",
-                "article_count": 13,
-                "avg_credibility": 92.8,
-                "sentiment_raw": -0.0465
+                "direction": "Up",
+                "article_count": 19,
+                "avg_credibility": 93.2,
+                "sentiment_raw": 0.1455
             },
             "weights": {
                 "rf": 0.02,
@@ -253,25 +253,25 @@
             "model_source": "adaptive_ensemble"
         },
         "AMD": {
-            "predicted_pct": -0.009079362881502044,
-            "predicted_dir": "Down",
-            "rf_pct": -0.034213655559868564,
-            "arima_pct": -0.024557397668049093,
-            "news_pct": -0.008429999999999998,
-            "price_ml_pct": 0.001012909999999998,
+            "predicted_pct": 0.001787209571796001,
+            "predicted_dir": "Up",
+            "rf_pct": 0.0030712216599795773,
+            "arima_pct": 0.03902793695967654,
+            "news_pct": 0.0009500430107526882,
+            "price_ml_pct": 0.002609297599243856,
             "price_ml_dir": "Up",
-            "probability_up": 0.52532275,
+            "probability_up": 0.5652324399810964,
             "price_ml_models": {
-                "logistic": 0.4487,
-                "random_forest": 0.7519,
-                "gradient_boosting": 0.2765,
-                "stacking": 0.609
+                "logistic": 0.5839,
+                "random_forest": 0.5936,
+                "gradient_boosting": 0.5068,
+                "stacking": 0.5726
             },
             "news_info": {
-                "direction": "Down",
-                "article_count": 1,
-                "avg_credibility": 94.0,
-                "sentiment_raw": -0.4215
+                "direction": "Up",
+                "article_count": 2,
+                "avg_credibility": 93.0,
+                "sentiment_raw": 0.0475
             },
             "weights": {
                 "rf": 0.02,
@@ -282,24 +282,24 @@
             "model_source": "adaptive_ensemble"
         },
         "TSM": {
-            "predicted_pct": 0.0002819477548789233,
+            "predicted_pct": 0.00288895198765734,
             "predicted_dir": "Up",
-            "rf_pct": 0.008398990522588252,
-            "arima_pct": -0.004384046397027417,
+            "rf_pct": -0.002025409823496563,
+            "arima_pct": 0.012737402669559496,
             "news_pct": 0.0,
-            "price_ml_pct": -0.0031691357096323893,
+            "price_ml_pct": -0.0020451103024662666,
             "price_ml_dir": "Down",
-            "probability_up": 0.4207716072591903,
+            "probability_up": 0.44887224243834334,
             "price_ml_models": {
-                "logistic": 0.3162,
-                "random_forest": 0.4695,
-                "gradient_boosting": 0.4115,
-                "stacking": 0.4892
+                "logistic": 0.4793,
+                "random_forest": 0.3568,
+                "gradient_boosting": 0.4465,
+                "stacking": 0.5118
             },
             "news_info": {
                 "direction": "Neutral",
-                "article_count": 1,
-                "avg_credibility": 100.0,
+                "article_count": 2,
+                "avg_credibility": 97.5,
                 "sentiment_raw": 0.0
             },
             "weights": {
@@ -311,19 +311,19 @@
             "model_source": "adaptive_ensemble"
         },
         "SMH": {
-            "predicted_pct": -0.0100574037040027,
+            "predicted_pct": -0.009395089102656046,
             "predicted_dir": "Down",
-            "rf_pct": -0.02224585877230412,
-            "arima_pct": -0.005645041947002169,
+            "rf_pct": -0.013656879587996882,
+            "arima_pct": 0.017517585095557876,
             "news_pct": -0.010014,
-            "price_ml_pct": -0.0043218126568467,
+            "price_ml_pct": -0.0029583636006546635,
             "price_ml_dir": "Down",
-            "probability_up": 0.3919546835788325,
+            "probability_up": 0.4260409099836334,
             "price_ml_models": {
-                "logistic": 0.3164,
-                "random_forest": 0.3886,
-                "gradient_boosting": 0.3153,
-                "stacking": 0.5471
+                "logistic": 0.3333,
+                "random_forest": 0.3938,
+                "gradient_boosting": 0.4407,
+                "stacking": 0.5377
             },
             "news_info": {
                 "direction": "Down",
@@ -340,53 +340,53 @@
             "model_source": "adaptive_ensemble"
         },
         "MU": {
-            "predicted_pct": -0.0001842316051607645,
-            "predicted_dir": "Down",
-            "rf_pct": 0.013888715441662435,
-            "arima_pct": -0.012832281645165873,
-            "news_pct": 7.997379912663765e-05,
-            "price_ml_pct": -0.004559714816781733,
+            "predicted_pct": 0.0002090482780593483,
+            "predicted_dir": "Up",
+            "rf_pct": -0.015409087485066829,
+            "arima_pct": 0.04520417451623905,
+            "news_pct": -0.0017055571428571423,
+            "price_ml_pct": -0.002058899309612321,
             "price_ml_dir": "Down",
-            "probability_up": 0.3860071295804567,
+            "probability_up": 0.448527517259692,
             "price_ml_models": {
-                "logistic": 0.4103,
-                "random_forest": 0.4967,
-                "gradient_boosting": 0.1649,
-                "stacking": 0.4916
+                "logistic": 0.4995,
+                "random_forest": 0.6054,
+                "gradient_boosting": 0.1819,
+                "stacking": 0.5265
             },
             "news_info": {
-                "direction": "Up",
-                "article_count": 5,
-                "avg_credibility": 91.6,
-                "sentiment_raw": 0.004
+                "direction": "Down",
+                "article_count": 3,
+                "avg_credibility": 93.3,
+                "sentiment_raw": -0.0853
             },
             "weights": {
                 "rf": 0.022,
-                "arima": 0.034,
-                "news": 0.917,
-                "price_ml": 0.027
+                "arima": 0.047,
+                "news": 0.897,
+                "price_ml": 0.034
             },
             "model_source": "adaptive_ensemble"
         },
         "WDC": {
-            "predicted_pct": -0.004398593528508979,
+            "predicted_pct": -0.011909141948553786,
             "predicted_dir": "Down",
-            "rf_pct": 0.0005590077034958585,
-            "arima_pct": -0.009703281542232715,
+            "rf_pct": -0.028326995797111235,
+            "arima_pct": -0.0010776355871794643,
             "news_pct": 0.0,
-            "price_ml_pct": -0.004051506579062636,
+            "price_ml_pct": -0.006322795882610599,
             "price_ml_dir": "Down",
-            "probability_up": 0.3987123355234341,
+            "probability_up": 0.341930102934735,
             "price_ml_models": {
-                "logistic": 0.193,
-                "random_forest": 0.4977,
-                "gradient_boosting": 0.3378,
-                "stacking": 0.6093
+                "logistic": 0.3744,
+                "random_forest": 0.3676,
+                "gradient_boosting": 0.1415,
+                "stacking": 0.5894
             },
             "news_info": {
                 "direction": "Neutral",
-                "article_count": 2,
-                "avg_credibility": 87.5,
+                "article_count": 1,
+                "avg_credibility": 85.0,
                 "sentiment_raw": 0.0
             },
             "weights": {
@@ -398,25 +398,25 @@
             "model_source": "adaptive_ensemble"
         },
         "TSLA": {
-            "predicted_pct": -0.0025677629257912626,
-            "predicted_dir": "Down",
-            "rf_pct": -0.0030779987864899693,
-            "arima_pct": 0.001885179245278562,
-            "news_pct": -0.0026475051546391752,
-            "price_ml_pct": -0.0027625845020463834,
+            "predicted_pct": 0.014663707288008058,
+            "predicted_dir": "Up",
+            "rf_pct": 0.003753350405929562,
+            "arima_pct": -0.001390217840848652,
+            "news_pct": 0.015566,
+            "price_ml_pct": -0.0007797677671668946,
             "price_ml_dir": "Down",
-            "probability_up": 0.4309353874488404,
+            "probability_up": 0.48050580582082764,
             "price_ml_models": {
-                "logistic": 0.5612,
-                "random_forest": 0.4517,
-                "gradient_boosting": 0.2107,
-                "stacking": 0.4896
+                "logistic": 0.5098,
+                "random_forest": 0.4377,
+                "gradient_boosting": 0.4866,
+                "stacking": 0.4897
             },
             "news_info": {
-                "direction": "Down",
-                "article_count": 2,
-                "avg_credibility": 97.0,
-                "sentiment_raw": -0.1324
+                "direction": "Up",
+                "article_count": 1,
+                "avg_credibility": 90.0,
+                "sentiment_raw": 0.7783
             },
             "weights": {
                 "rf": 0.02,
@@ -427,19 +427,19 @@
             "model_source": "adaptive_ensemble"
         },
         "RKLB": {
-            "predicted_pct": 0.01530933028161692,
-            "predicted_dir": "Up",
-            "rf_pct": 0.019892280227665142,
-            "arima_pct": 0.023860706082247277,
+            "predicted_pct": -0.0040201125334095285,
+            "predicted_dir": "Down",
+            "rf_pct": 0.003689297913494429,
+            "arima_pct": -0.009622309542818513,
             "news_pct": 0.0,
-            "price_ml_pct": 0.002175004489598451,
-            "price_ml_dir": "Up",
-            "probability_up": 0.5543751122399613,
+            "price_ml_pct": -0.006127325940977262,
+            "price_ml_dir": "Down",
+            "probability_up": 0.34681685147556846,
             "price_ml_models": {
-                "logistic": 0.554,
-                "random_forest": 0.4704,
-                "gradient_boosting": 0.6814,
-                "stacking": 0.4858
+                "logistic": 0.3449,
+                "random_forest": 0.3412,
+                "gradient_boosting": 0.2065,
+                "stacking": 0.5407
             },
             "news_info": {
                 "direction": "Neutral",
@@ -456,19 +456,19 @@
             "model_source": "adaptive_ensemble"
         },
         "Bitcoin": {
-            "predicted_pct": 0.0019341807334711763,
+            "predicted_pct": 0.0012786478400272818,
             "predicted_dir": "Up",
-            "rf_pct": 0.00451769437239259,
-            "arima_pct": 0.0003412506117388218,
+            "rf_pct": 0.002251568179421869,
+            "arima_pct": 0.00019526240418025724,
             "news_pct": 0.0,
-            "price_ml_pct": 0.0023776458356417375,
+            "price_ml_pct": 0.0021255498614958456,
             "price_ml_dir": "Up",
-            "probability_up": 0.5594411458910434,
+            "probability_up": 0.5531387465373961,
             "price_ml_models": {
-                "logistic": 0.418,
-                "random_forest": 0.4817,
-                "gradient_boosting": 0.8223,
-                "stacking": 0.4499
+                "logistic": 0.4779,
+                "random_forest": 0.5758,
+                "gradient_boosting": 0.6573,
+                "stacking": 0.4726
             },
             "news_info": {
                 "direction": "Neutral",
@@ -487,543 +487,543 @@
     },
     "model_weights": {
         "S&P 500": {
-            "rf": 0.191,
-            "arima": 0.063,
-            "news": 0.705,
-            "price_ml": 0.041,
-            "samples": 111
+            "rf": 0.117,
+            "arima": 0.044,
+            "news": 0.795,
+            "price_ml": 0.044,
+            "samples": 112
         },
         "Nasdaq": {
             "rf": 0.048,
             "arima": 0.02,
-            "news": 0.909,
-            "price_ml": 0.023,
-            "samples": 111
+            "news": 0.905,
+            "price_ml": 0.027,
+            "samples": 112
         },
         "Gold": {
             "rf": 0.02,
             "arima": 0.021,
             "news": 0.02,
             "price_ml": 0.938,
-            "samples": 111
+            "samples": 112
         },
         "SCB": {
             "rf": 0.02,
             "arima": 0.02,
             "news": 0.94,
             "price_ml": 0.02,
-            "samples": 108
+            "samples": 109
         },
         "TQM": {
-            "rf": 0.049,
-            "arima": 0.02,
+            "rf": 0.035,
+            "arima": 0.021,
             "news": 0.0,
-            "price_ml": 0.931,
-            "samples": 108
+            "price_ml": 0.945,
+            "samples": 109
         },
         "IVV": {
             "rf": 0.02,
-            "arima": 0.073,
-            "news": 0.873,
-            "price_ml": 0.033,
-            "samples": 109
+            "arima": 0.048,
+            "news": 0.905,
+            "price_ml": 0.027,
+            "samples": 110
         },
         "Google": {
-            "rf": 0.02,
-            "arima": 0.027,
-            "news": 0.929,
-            "price_ml": 0.024,
-            "samples": 109
+            "rf": 0.249,
+            "arima": 0.419,
+            "news": 0.0,
+            "price_ml": 0.332,
+            "samples": 110
         },
         "NVDA": {
             "rf": 0.02,
             "arima": 0.02,
             "news": 0.838,
             "price_ml": 0.122,
-            "samples": 109
+            "samples": 110
         },
         "AMD": {
             "rf": 0.02,
             "arima": 0.02,
             "news": 0.94,
             "price_ml": 0.02,
-            "samples": 109
+            "samples": 110
         },
         "TSM": {
             "rf": 0.333,
             "arima": 0.333,
             "news": 0.0,
             "price_ml": 0.333,
-            "samples": 109
+            "samples": 110
         },
         "SMH": {
             "rf": 0.02,
             "arima": 0.02,
             "news": 0.94,
             "price_ml": 0.02,
-            "samples": 109
+            "samples": 110
         },
         "MU": {
             "rf": 0.022,
-            "arima": 0.034,
-            "news": 0.917,
-            "price_ml": 0.027,
-            "samples": 109
+            "arima": 0.047,
+            "news": 0.897,
+            "price_ml": 0.034,
+            "samples": 110
         },
         "WDC": {
             "rf": 0.333,
             "arima": 0.333,
             "news": 0.0,
             "price_ml": 0.333,
-            "samples": 109
+            "samples": 110
         },
         "TSLA": {
             "rf": 0.02,
             "arima": 0.02,
             "news": 0.94,
             "price_ml": 0.02,
-            "samples": 109
+            "samples": 110
         },
         "RKLB": {
             "rf": 0.333,
             "arima": 0.333,
             "news": 0.0,
             "price_ml": 0.333,
-            "samples": 109
+            "samples": 110
         },
         "Bitcoin": {
             "rf": 0.224,
             "arima": 0.453,
             "news": 0.0,
             "price_ml": 0.322,
-            "samples": 35
+            "samples": 36
         }
     },
     "arm_accuracy": {
         "S&P 500": {
             "legacy_rf": {
-                "recent_accuracy_pct": 47.7,
-                "samples": 111
+                "recent_accuracy_pct": 47.3,
+                "samples": 112
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 45.9,
-                "samples": 111
+                "recent_accuracy_pct": 45.5,
+                "samples": 112
             },
             "news": {
-                "recent_accuracy_pct": 48.6,
-                "samples": 109
+                "recent_accuracy_pct": 49.1,
+                "samples": 110
             },
             "price_ml": {
-                "recent_accuracy_pct": 43.0,
-                "samples": 107
+                "recent_accuracy_pct": 43.5,
+                "samples": 108
             }
         },
         "Nasdaq": {
             "legacy_rf": {
-                "recent_accuracy_pct": 50.5,
-                "samples": 111
+                "recent_accuracy_pct": 50.0,
+                "samples": 112
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 39.6,
-                "samples": 111
+                "recent_accuracy_pct": 39.3,
+                "samples": 112
             },
             "news": {
-                "recent_accuracy_pct": 47.9,
-                "samples": 96
+                "recent_accuracy_pct": 47.4,
+                "samples": 97
             },
             "price_ml": {
-                "recent_accuracy_pct": 45.8,
-                "samples": 107
+                "recent_accuracy_pct": 46.3,
+                "samples": 108
             }
         },
         "Gold": {
             "legacy_rf": {
-                "recent_accuracy_pct": 45.9,
-                "samples": 111
+                "recent_accuracy_pct": 46.4,
+                "samples": 112
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 47.7,
-                "samples": 111
+                "recent_accuracy_pct": 47.3,
+                "samples": 112
             },
             "news": {
-                "recent_accuracy_pct": 45.9,
-                "samples": 109
+                "recent_accuracy_pct": 45.5,
+                "samples": 110
             },
             "price_ml": {
-                "recent_accuracy_pct": 55.1,
-                "samples": 107
+                "recent_accuracy_pct": 54.6,
+                "samples": 108
             }
         },
         "SCB": {
             "legacy_rf": {
-                "recent_accuracy_pct": 47.2,
-                "samples": 108
+                "recent_accuracy_pct": 47.7,
+                "samples": 109
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 43.5,
-                "samples": 108
+                "recent_accuracy_pct": 44.0,
+                "samples": 109
             },
             "news": {
-                "recent_accuracy_pct": 45.5,
-                "samples": 11
+                "recent_accuracy_pct": 41.7,
+                "samples": 12
             },
             "price_ml": {
-                "recent_accuracy_pct": 35.2,
-                "samples": 105
+                "recent_accuracy_pct": 34.9,
+                "samples": 106
             }
         },
         "TQM": {
             "legacy_rf": {
-                "recent_accuracy_pct": 55.6,
-                "samples": 108
+                "recent_accuracy_pct": 55.0,
+                "samples": 109
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 47.2,
-                "samples": 108
+                "recent_accuracy_pct": 47.7,
+                "samples": 109
             },
             "news": {
                 "recent_accuracy_pct": 29.7,
                 "samples": 74
             },
             "price_ml": {
-                "recent_accuracy_pct": 59.0,
-                "samples": 105
+                "recent_accuracy_pct": 59.4,
+                "samples": 106
             }
         },
         "IVV": {
             "legacy_rf": {
-                "recent_accuracy_pct": 42.2,
-                "samples": 109
+                "recent_accuracy_pct": 42.7,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 48.6,
-                "samples": 109
+                "recent_accuracy_pct": 48.2,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 50.0,
-                "samples": 104
+                "recent_accuracy_pct": 50.5,
+                "samples": 105
             },
             "price_ml": {
-                "recent_accuracy_pct": 45.8,
-                "samples": 107
+                "recent_accuracy_pct": 45.4,
+                "samples": 108
             }
         },
         "Google": {
             "legacy_rf": {
-                "recent_accuracy_pct": 48.6,
-                "samples": 109
+                "recent_accuracy_pct": 48.2,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 53.2,
-                "samples": 109
+                "recent_accuracy_pct": 53.6,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 42.9,
-                "samples": 77
+                "recent_accuracy_pct": 42.3,
+                "samples": 78
             },
             "price_ml": {
-                "recent_accuracy_pct": 51.4,
-                "samples": 107
+                "recent_accuracy_pct": 51.9,
+                "samples": 108
             }
         },
         "NVDA": {
             "legacy_rf": {
-                "recent_accuracy_pct": 50.5,
-                "samples": 109
+                "recent_accuracy_pct": 50.9,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 49.5,
-                "samples": 109
+                "recent_accuracy_pct": 49.1,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 53.3,
-                "samples": 90
+                "recent_accuracy_pct": 53.8,
+                "samples": 91
             },
             "price_ml": {
-                "recent_accuracy_pct": 57.9,
-                "samples": 107
+                "recent_accuracy_pct": 58.3,
+                "samples": 108
             }
         },
         "AMD": {
             "legacy_rf": {
-                "recent_accuracy_pct": 47.7,
-                "samples": 109
+                "recent_accuracy_pct": 48.2,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 47.7,
-                "samples": 109
+                "recent_accuracy_pct": 48.2,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 45.8,
-                "samples": 48
+                "recent_accuracy_pct": 46.9,
+                "samples": 49
             },
             "price_ml": {
-                "recent_accuracy_pct": 44.9,
-                "samples": 107
+                "recent_accuracy_pct": 44.4,
+                "samples": 108
             }
         },
         "TSM": {
             "legacy_rf": {
-                "recent_accuracy_pct": 52.3,
-                "samples": 109
+                "recent_accuracy_pct": 51.8,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 45.9,
-                "samples": 109
+                "recent_accuracy_pct": 46.4,
+                "samples": 110
             },
             "news": {
                 "recent_accuracy_pct": 54.7,
                 "samples": 64
             },
             "price_ml": {
-                "recent_accuracy_pct": 50.5,
-                "samples": 107
+                "recent_accuracy_pct": 50.9,
+                "samples": 108
             }
         },
         "SMH": {
             "legacy_rf": {
-                "recent_accuracy_pct": 48.6,
-                "samples": 109
+                "recent_accuracy_pct": 49.1,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 50.5,
-                "samples": 109
+                "recent_accuracy_pct": 50.9,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 51.5,
-                "samples": 68
+                "recent_accuracy_pct": 52.2,
+                "samples": 69
             },
             "price_ml": {
-                "recent_accuracy_pct": 51.4,
-                "samples": 107
+                "recent_accuracy_pct": 51.9,
+                "samples": 108
             }
         },
         "MU": {
             "legacy_rf": {
-                "recent_accuracy_pct": 47.7,
-                "samples": 109
+                "recent_accuracy_pct": 47.3,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 50.5,
-                "samples": 109
+                "recent_accuracy_pct": 50.9,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 46.7,
-                "samples": 90
+                "recent_accuracy_pct": 46.2,
+                "samples": 91
             },
             "price_ml": {
-                "recent_accuracy_pct": 48.6,
-                "samples": 107
+                "recent_accuracy_pct": 49.1,
+                "samples": 108
             }
         },
         "WDC": {
             "legacy_rf": {
-                "recent_accuracy_pct": 46.8,
-                "samples": 109
+                "recent_accuracy_pct": 46.4,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 57.8,
-                "samples": 109
+                "recent_accuracy_pct": 58.2,
+                "samples": 110
             },
             "news": {
                 "recent_accuracy_pct": 59.0,
                 "samples": 39
             },
             "price_ml": {
-                "recent_accuracy_pct": 58.9,
-                "samples": 107
+                "recent_accuracy_pct": 59.3,
+                "samples": 108
             }
         },
         "TSLA": {
             "legacy_rf": {
-                "recent_accuracy_pct": 46.8,
-                "samples": 109
+                "recent_accuracy_pct": 47.3,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 51.4,
-                "samples": 109
+                "recent_accuracy_pct": 50.9,
+                "samples": 110
             },
             "news": {
-                "recent_accuracy_pct": 55.6,
-                "samples": 45
+                "recent_accuracy_pct": 56.5,
+                "samples": 46
             },
             "price_ml": {
-                "recent_accuracy_pct": 52.3,
-                "samples": 107
+                "recent_accuracy_pct": 52.8,
+                "samples": 108
             }
         },
         "RKLB": {
             "legacy_rf": {
-                "recent_accuracy_pct": 52.3,
-                "samples": 109
+                "recent_accuracy_pct": 52.7,
+                "samples": 110
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 59.6,
-                "samples": 109
+                "recent_accuracy_pct": 60.0,
+                "samples": 110
             },
             "news": {
                 "recent_accuracy_pct": 38.9,
                 "samples": 18
             },
             "price_ml": {
-                "recent_accuracy_pct": 52.3,
-                "samples": 107
+                "recent_accuracy_pct": 52.8,
+                "samples": 108
             }
         },
         "Bitcoin": {
             "legacy_rf": {
-                "recent_accuracy_pct": 54.3,
-                "samples": 35
+                "recent_accuracy_pct": 55.6,
+                "samples": 36
             },
             "legacy_arima": {
-                "recent_accuracy_pct": 62.9,
-                "samples": 35
+                "recent_accuracy_pct": 63.9,
+                "samples": 36
             },
             "news": {
                 "recent_accuracy_pct": 33.3,
                 "samples": 12
             },
             "price_ml": {
-                "recent_accuracy_pct": 57.6,
-                "samples": 33
+                "recent_accuracy_pct": 58.8,
+                "samples": 34
             }
         }
     },
     "evaluation": {
-        "prediction_was_for": "2026-11-24",
-        "made_on": "2026-11-24",
+        "prediction_was_for": "2026-11-25",
+        "made_on": "2026-11-25",
         "results": {
             "S&P 500": {
-                "predicted_pct": -0.0008793500920832326,
-                "predicted_dir": "Down",
-                "actual_pct": -0.0049853849660134,
+                "predicted_pct": 0.0016613599512562,
+                "predicted_dir": "Up",
+                "actual_pct": -0.0025426788154353807,
                 "actual_dir": "Down",
-                "correct": true
+                "correct": false
             },
             "Nasdaq": {
-                "predicted_pct": 0.0007164042843060548,
+                "predicted_pct": 0.0025087219544611375,
                 "predicted_dir": "Up",
-                "actual_pct": -0.014779077587664197,
+                "actual_pct": -0.006224873621289493,
                 "actual_dir": "Down",
                 "correct": false
             },
             "Gold": {
-                "predicted_pct": 0.0064054578805619175,
+                "predicted_pct": 0.007262329936361894,
                 "predicted_dir": "Up",
-                "actual_pct": -0.024511147065143974,
+                "actual_pct": -0.007327508978691723,
                 "actual_dir": "Down",
                 "correct": false
             },
             "SCB": {
-                "predicted_pct": 0.011569391695639407,
+                "predicted_pct": 0.011514152021886263,
                 "predicted_dir": "Up",
-                "actual_pct": 0.003257328990228013,
-                "actual_dir": "Up",
-                "correct": true
-            },
-            "TQM": {
-                "predicted_pct": -0.007175023497561561,
-                "predicted_dir": "Down",
-                "actual_pct": 0.01818181818181818,
-                "actual_dir": "Up",
+                "actual_pct": -0.012987012987012988,
+                "actual_dir": "Down",
                 "correct": false
             },
-            "IVV": {
-                "predicted_pct": -0.0011745425561065829,
+            "TQM": {
+                "predicted_pct": -0.008838690515296154,
                 "predicted_dir": "Down",
-                "actual_pct": -0.004838122941559903,
+                "actual_pct": -0.0035714421953473774,
+                "actual_dir": "Down",
+                "correct": true
+            },
+            "IVV": {
+                "predicted_pct": -0.0012738411469985311,
+                "predicted_dir": "Down",
+                "actual_pct": -0.0027285669359501967,
                 "actual_dir": "Down",
                 "correct": true
             },
             "Google": {
-                "predicted_pct": 0.006368303344083721,
+                "predicted_pct": 0.005462909217379494,
                 "predicted_dir": "Up",
-                "actual_pct": -0.01081183355036044,
+                "actual_pct": -0.021322278981311057,
                 "actual_dir": "Down",
                 "correct": false
             },
             "NVDA": {
-                "predicted_pct": 0.0010861483554920515,
-                "predicted_dir": "Up",
-                "actual_pct": -0.05858829439653455,
+                "predicted_pct": -0.0007231128574791448,
+                "predicted_dir": "Down",
+                "actual_pct": -0.039129885699515976,
                 "actual_dir": "Down",
-                "correct": false
+                "correct": true
             },
             "AMD": {
-                "predicted_pct": 0.009613391383132141,
-                "predicted_dir": "Up",
-                "actual_pct": -0.08862965465253765,
+                "predicted_pct": -0.009079362881502044,
+                "predicted_dir": "Down",
+                "actual_pct": -0.017518790202149147,
                 "actual_dir": "Down",
-                "correct": false
+                "correct": true
             },
             "TSM": {
-                "predicted_pct": 0.00256372195755816,
+                "predicted_pct": 0.0002819477548789233,
                 "predicted_dir": "Up",
-                "actual_pct": -0.03960394294488749,
+                "actual_pct": -0.019644947392136708,
                 "actual_dir": "Down",
                 "correct": false
             },
             "SMH": {
-                "predicted_pct": -0.01322741125082712,
+                "predicted_pct": -0.0100574037040027,
                 "predicted_dir": "Down",
-                "actual_pct": -0.07264547178897948,
+                "actual_pct": -0.010052744100578501,
                 "actual_dir": "Down",
                 "correct": true
             },
             "MU": {
-                "predicted_pct": -0.016409364748170386,
+                "predicted_pct": -0.0001842316051607645,
                 "predicted_dir": "Down",
-                "actual_pct": -0.11008906716945996,
+                "actual_pct": -0.045316659558060836,
                 "actual_dir": "Down",
                 "correct": true
             },
             "WDC": {
-                "predicted_pct": -0.0015323798286804669,
+                "predicted_pct": -0.004398593528508979,
                 "predicted_dir": "Down",
-                "actual_pct": -0.07838515657853239,
+                "actual_pct": -0.005475451480784788,
                 "actual_dir": "Down",
                 "correct": true
             },
             "TSLA": {
-                "predicted_pct": -0.0009050973431757009,
+                "predicted_pct": -0.0025677629257912626,
                 "predicted_dir": "Down",
-                "actual_pct": -0.002023553148414825,
+                "actual_pct": -0.011801960366496542,
                 "actual_dir": "Down",
                 "correct": true
             },
             "RKLB": {
-                "predicted_pct": 0.009030689585591336,
+                "predicted_pct": 0.01530933028161692,
                 "predicted_dir": "Up",
-                "actual_pct": -0.07354425644419033,
-                "actual_dir": "Down",
-                "correct": false
+                "actual_pct": 0.02261854993217256,
+                "actual_dir": "Up",
+                "correct": true
             },
             "Bitcoin": {
-                "predicted_pct": 0.0021402380581540302,
+                "predicted_pct": 0.0019341807334711763,
                 "predicted_dir": "Up",
-                "actual_pct": -0.023904512644916928,
-                "actual_dir": "Down",
-                "correct": false
+                "actual_pct": 0.010551584434250548,
+                "actual_dir": "Up",
+                "correct": true
             }
         }
     },
     "model_validation": {
         "price_shadow": {
             "market_days": 60,
-            "samples": 874,
-            "correct": 453,
-            "accuracy_pct": 51.8,
+            "samples": 875,
+            "correct": 456,
+            "accuracy_pct": 52.1,
             "target_accuracy_pct": 75.0,
-            "gap_to_target_pct": 23.2,
+            "gap_to_target_pct": 22.9,
             "reached_target": false
         },
         "news_shadow": {
             "market_days": 60,
-            "samples": 874,
-            "correct": 447,
-            "accuracy_pct": 51.1,
+            "samples": 875,
+            "correct": 450,
+            "accuracy_pct": 51.4,
             "target_accuracy_pct": 75.0,
-            "gap_to_target_pct": 23.9,
+            "gap_to_target_pct": 23.6,
             "reached_target": false,
             "days_collected": 60,
             "days_with_eligible_news": 60,
@@ -1038,203 +1038,92 @@
         "floor": 0.02
     },
     "stats": {
-        "overall_accuracy_pct": 48.4,
-        "total_evaluated": 116,
+        "overall_accuracy_pct": 48.5,
+        "total_evaluated": 117,
         "per_symbol": {
             "S&P 500": {
-                "total": 111,
+                "total": 112,
                 "correct": 47,
-                "accuracy_pct": 42.3
+                "accuracy_pct": 42.0
             },
             "Nasdaq": {
-                "total": 111,
+                "total": 112,
                 "correct": 48,
-                "accuracy_pct": 43.2
+                "accuracy_pct": 42.9
             },
             "Gold": {
-                "total": 111,
+                "total": 112,
                 "correct": 57,
-                "accuracy_pct": 51.4
+                "accuracy_pct": 50.9
             },
             "SCB": {
-                "total": 108,
+                "total": 109,
                 "correct": 51,
-                "accuracy_pct": 47.2
+                "accuracy_pct": 46.8
             },
             "TQM": {
-                "total": 108,
-                "correct": 56,
-                "accuracy_pct": 51.9
+                "total": 109,
+                "correct": 57,
+                "accuracy_pct": 52.3
             },
             "IVV": {
-                "total": 109,
-                "correct": 48,
-                "accuracy_pct": 44.0
+                "total": 110,
+                "correct": 49,
+                "accuracy_pct": 44.5
             },
             "Google": {
-                "total": 109,
+                "total": 110,
                 "correct": 49,
-                "accuracy_pct": 45.0
+                "accuracy_pct": 44.5
             },
             "NVDA": {
-                "total": 109,
-                "correct": 57,
-                "accuracy_pct": 52.3
+                "total": 110,
+                "correct": 58,
+                "accuracy_pct": 52.7
             },
             "AMD": {
-                "total": 109,
-                "correct": 56,
-                "accuracy_pct": 51.4
+                "total": 110,
+                "correct": 57,
+                "accuracy_pct": 51.8
             },
             "TSM": {
-                "total": 109,
+                "total": 110,
                 "correct": 54,
-                "accuracy_pct": 49.5
+                "accuracy_pct": 49.1
             },
             "SMH": {
-                "total": 109,
-                "correct": 56,
-                "accuracy_pct": 51.4
+                "total": 110,
+                "correct": 57,
+                "accuracy_pct": 51.8
             },
             "MU": {
-                "total": 109,
-                "correct": 52,
-                "accuracy_pct": 47.7
+                "total": 110,
+                "correct": 53,
+                "accuracy_pct": 48.2
             },
             "WDC": {
-                "total": 109,
-                "correct": 57,
-                "accuracy_pct": 52.3
+                "total": 110,
+                "correct": 58,
+                "accuracy_pct": 52.7
             },
             "TSLA": {
-                "total": 109,
-                "correct": 54,
-                "accuracy_pct": 49.5
+                "total": 110,
+                "correct": 55,
+                "accuracy_pct": 50.0
             },
             "RKLB": {
-                "total": 109,
-                "correct": 53,
-                "accuracy_pct": 48.6
+                "total": 110,
+                "correct": 54,
+                "accuracy_pct": 49.1
             },
             "Bitcoin": {
-                "total": 35,
-                "correct": 15,
-                "accuracy_pct": 42.9
+                "total": 36,
+                "correct": 16,
+                "accuracy_pct": 44.4
             }
         },
         "all_correct_streak": 0,
         "recent_history": [
-            {
-                "for_date": "2026-10-14",
-                "made_on": "2026-10-14",
-                "symbols": {
-                    "S&P 500": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.000718111517396921,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.011083313805295054,
-                        "correct": true
-                    },
-                    "Nasdaq": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.008920401117596621,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.01880254953766853,
-                        "correct": true
-                    },
-                    "Gold": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.002650897333434777,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.016613579486412216,
-                        "correct": true
-                    },
-                    "SCB": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.0019222296612114724,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.006825938566552901,
-                        "correct": false
-                    },
-                    "TQM": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.0032255922613434245,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.013422806334599394,
-                        "correct": true
-                    },
-                    "IVV": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.00022568450725328617,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.010811924417741509,
-                        "correct": true
-                    },
-                    "Google": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.0008064540861716998,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.017355373825668874,
-                        "correct": false
-                    },
-                    "NVDA": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.002684131971762207,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.03159461353805519,
-                        "correct": true
-                    },
-                    "AMD": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.004593903398770786,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.05732171864863677,
-                        "correct": false
-                    },
-                    "TSM": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.0064415100960123275,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.0339683574834845,
-                        "correct": false
-                    },
-                    "SMH": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.002136586201766286,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.039753800375642474,
-                        "correct": false
-                    },
-                    "MU": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.003410731860979636,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.04082728173515467,
-                        "correct": true
-                    },
-                    "WDC": {
-                        "predicted_dir": "Up",
-                        "predicted_pct": 0.00464880428467908,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.04362897145955886,
-                        "correct": false
-                    },
-                    "TSLA": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.0007775229682720382,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.02150682804663188,
-                        "correct": true
-                    },
-                    "RKLB": {
-                        "predicted_dir": "Down",
-                        "predicted_pct": -0.0027601242832230666,
-                        "actual_dir": "Down",
-                        "actual_pct": -0.07848023699355766,
-                        "correct": true
-                    }
-                }
-            },
             {
                 "for_date": "2026-10-15",
                 "made_on": "2026-10-15",
@@ -4530,12 +4419,130 @@
                         "correct": false
                     }
                 }
+            },
+            {
+                "for_date": "2026-11-25",
+                "made_on": "2026-11-25",
+                "symbols": {
+                    "S&P 500": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.0016613599512562,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.0025426788154353807,
+                        "correct": false
+                    },
+                    "Nasdaq": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.0025087219544611375,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.006224873621289493,
+                        "correct": false
+                    },
+                    "Gold": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.007262329936361894,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.007327508978691723,
+                        "correct": false
+                    },
+                    "SCB": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.011514152021886263,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.012987012987012988,
+                        "correct": false
+                    },
+                    "TQM": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.008838690515296154,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.0035714421953473774,
+                        "correct": true
+                    },
+                    "IVV": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.0012738411469985311,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.0027285669359501967,
+                        "correct": true
+                    },
+                    "Google": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.005462909217379494,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.021322278981311057,
+                        "correct": false
+                    },
+                    "NVDA": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.0007231128574791448,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.039129885699515976,
+                        "correct": true
+                    },
+                    "AMD": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.009079362881502044,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.017518790202149147,
+                        "correct": true
+                    },
+                    "TSM": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.0002819477548789233,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.019644947392136708,
+                        "correct": false
+                    },
+                    "SMH": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.0100574037040027,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.010052744100578501,
+                        "correct": true
+                    },
+                    "MU": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.0001842316051607645,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.045316659558060836,
+                        "correct": true
+                    },
+                    "WDC": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.004398593528508979,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.005475451480784788,
+                        "correct": true
+                    },
+                    "TSLA": {
+                        "predicted_dir": "Down",
+                        "predicted_pct": -0.0025677629257912626,
+                        "actual_dir": "Down",
+                        "actual_pct": -0.011801960366496542,
+                        "correct": true
+                    },
+                    "RKLB": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.01530933028161692,
+                        "actual_dir": "Up",
+                        "actual_pct": 0.02261854993217256,
+                        "correct": true
+                    },
+                    "Bitcoin": {
+                        "predicted_dir": "Up",
+                        "predicted_pct": 0.0019341807334711763,
+                        "actual_dir": "Up",
+                        "actual_pct": 0.010551584434250548,
+                        "correct": true
+                    }
+                }
             }
         ],
         "baselines": {
-            "always_up_pct": 45.8,
-            "momentum_pct": 52.4,
-            "samples": 1674
+            "always_up_pct": 45.5,
+            "momentum_pct": 52.6,
+            "samples": 1690
         }
     },
     "news": [
@@ -4645,11 +4652,39 @@
             "published_at": "2025-01-27T03:33:00+00:00"
         },
         {
+            "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+            "domain": "cnbc.com",
+            "credibility": 92,
+            "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+            "published_at": "2026-11-26T07:30:11+00:00"
+        },
+        {
+            "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+            "domain": "cnbc.com",
+            "credibility": 92,
+            "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+            "published_at": "2026-11-26T05:36:01+00:00"
+        },
+        {
+            "title": "Prediction markets push OpenAI IPO expectations later into 2027",
+            "domain": "cnbc.com",
+            "credibility": 92,
+            "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
+            "published_at": "2026-11-25T17:08:03+00:00"
+        },
+        {
+            "title": "Liesman: Nvidia whiplash tests Kevin Warsh\u2019s push to read market signals",
+            "domain": "cnbc.com",
+            "credibility": 92,
+            "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+            "published_at": "2026-11-25T12:26:41+00:00"
+        },
+        {
             "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
             "domain": "cnbc.com",
             "credibility": 92,
             "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-            "published_at": "2026-11-25T01:13:56+00:00"
+            "published_at": "2026-11-25T14:29:00+00:00"
         },
         {
             "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
@@ -4685,40 +4720,12 @@
             "credibility": 92,
             "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
             "published_at": "2026-11-23T23:28:19+00:00"
-        },
-        {
-            "title": "How China is using summits to expand its global influence",
-            "domain": "cnbc.com",
-            "credibility": 92,
-            "url": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
-            "published_at": "2026-11-21T06:00:02+00:00"
-        },
-        {
-            "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-            "domain": "cnbc.com",
-            "credibility": 92,
-            "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-            "published_at": "2026-11-20T19:59:03+00:00"
-        },
-        {
-            "title": "Warsh wants Fed officials to talk less. Instead, they\u2019re talking more",
-            "domain": "cnbc.com",
-            "credibility": 92,
-            "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-            "published_at": "2026-11-20T21:10:48+00:00"
-        },
-        {
-            "title": "The bull market has a new problem. The 'smart money' is selling",
-            "domain": "cnbc.com",
-            "credibility": 92,
-            "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-            "published_at": "2026-11-20T14:15:29+00:00"
         }
     ],
     "news_fetch_stats": {
-        "total_fetched": 221,
-        "accepted": 94,
-        "rejected": 127,
+        "total_fetched": 220,
+        "accepted": 92,
+        "rejected": 128,
         "min_credibility": 80
     }
 }
